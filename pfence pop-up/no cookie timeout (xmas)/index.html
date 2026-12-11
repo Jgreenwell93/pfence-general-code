@@ -15,33 +15,25 @@
         &times;
       </button>
       <div id="pop-up-content">
-        <div id="pop-up-text-contain">
-          <h2 id="popup-title" class="pop-up-text">Limited-Time Independence Day Savings</h2>
-          <p id="popup-desc" class="pop-up-text">
-            Standard discounts for all customers
-            <br>
-            Military & Veterans get DOUBLE discounts through 7/4
-            <br>
-            Ends 7/11
-          </p>
-          <a id="pop-up-btn" href="https://www.pflugervillepfencecompany.com/instant-quote">Get My Free Estimate</a>
+        <div id="pop-up-btn-container">
+          <a class="pop-up-btn" href="tel:15122841553">Call Now</a>
+          <a class="pop-up-btn" href="https://www.pflugervillepfencecompany.com/contact">Schedule My Spot</a>
         </div>
       </div>
     </div>
   </div>
   <style>
-
     #pop-up-content {
       display: flex;
-      flex-direction: row;
+      flex-direction: column;
       height: 100%;
       width: auto;
       align-items: flex-start;
-      justify-content: center;
+      justify-content: flex-end;
       align-items: center;
-      background-image: url("https://irp.cdn-website.com/c5b0615e/dms3rep/multi/red-white-blue-fireworks.gif?duid=0cc9039f");
+      background-image: url("/pfence pop-up/no cookie timeout (xmas)/assets/RenderedImage.jpeg");
       background-repeat: no-repeat;
-      background-size: cover;
+      background-size: contain;
     }
 
     @media screen and (max-width:973px) {
@@ -50,83 +42,33 @@
       }
     }
 
-    @media screen and (max-width:973px) {
-      #pop-up-content {
-        align-items: center;
+    @media screen and (max-width:870px) {
+      #pop-up-content{
+        background-image: url("/pfence pop-up/no cookie timeout (xmas)/assets/holiday-image-left.jpeg");
       }
     }
 
-    #pop-up-text-contain {
+
+    #pop-up-btn-container {
       display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      padding:15px;
-      width: 70%;
-      background-color: rgba(0, 0, 0, 0.7);
-      
-      border-radius: 15px;
-    }
-
-    @media screen and (max-width:973px) {
-      #pop-up-text-contain {
-        padding-top: 0;
-        padding-left: 0;
-        padding-bottom: 10px;
-        width: 100%;
-        height: 100%;
-      }
-    }
-
-    #popup-title {
-      font-weight: bold;
-      font-size: 40px;
-      margin-bottom: 0;
-      color: white;
-      margin: 0;
-    }
-
-    @media screen and (max-width:1327px) {
-      #popup-title {
-        margin: 0;
-      }
-    }
-
-    @media screen and (max-width:723px) {
-      #popup-title {
-        font-size: 35px;
-      }
-    }
-
-    #popup-desc {
-      font-size: 35px;
-      margin-top: 20px;
+      flex-direction: row;
+      justify-content: space-evenly;
       width: 80%;
-      color: white;
-      margin-bottom: 0;
     }
 
-    @media screen and (max-width:973px) {
-      #popup-desc {
-        margin: 0;
-        padding-top: 20px;
-        padding-bottom: 20px;
+    @media screen and (max-width:1415px) {
+      #pop-up-btn-container {
+        width: 100%;
       }
     }
-
-    @media screen and (max-width:723px) {
-      #popup-desc {
-        padding-top: 20px;
-        padding-bottom: 20px;
-        font-size: 30px;
-      }
+    @media screen and (max-width:870px) {
+      #pop-up-btn-container {
+      flex-direction: column;
+      align-items: center;
+    }
     }
 
-    .pop-up-text {
-      font-family: 'Montserrat';
-    }
-
-    #pop-up-btn {
+    .pop-up-btn {
       display: flex;
       justify-content: center;
       align-items: center;
@@ -142,12 +84,18 @@
     }
 
     @media screen and (max-width:1327px) {
-      #pop-up-btn {
+      .pop-up-btn {
         margin-top: 0;
       }
     }
+    
+    @media screen and (max-width:870px) {
+      .pop-up-btn {
+        margin-top: 3px;
+      }
+    }
 
-    #pop-up-btn:hover {
+    .pop-up-btn:hover {
       border-style: solid;
       border-color: black;
       border-width: 1px;
@@ -176,8 +124,8 @@
       padding: 5px;
       max-width: 45vw;
       width: 100%;
-      max-height: 50vh;
-      height: 50%;
+      max-height: 80vh;
+      height: 42vw;
       border-radius: 8px;
       position: relative;
       text-align: center;
@@ -186,25 +134,21 @@
       outline: none;
     }
 
-    @media screen and (max-width:973px) {
+    @media screen and (max-width:1250px) {
       .popup {
-        padding: 0;
-        max-width: 70vw;
-        min-height: 70vw;
+        max-height: 100vh;
+        max-width: 100vw;
+        width: 70%;
+        height: 65vw;
       }
     }
 
-    @media screen and (max-width:690px) {
+    @media screen and (max-width:870px) {
       .popup {
-        max-width: 85vw;
-        min-height: 85vw;
-      }
-    }
-
-    @media screen and (max-width:590px) {
-      .popup {
-        max-width: 85vw;
-        min-height: 80vh;
+        max-height: 100vh;
+        max-width: 100vw;
+        width: 70vw;
+        height: 74vh;
       }
     }
 
@@ -234,7 +178,7 @@
     }
 
     /* === DEV MODE: FORCE POPUP VISIBLE === */
-     #popup-overlay {
+    #popup-overlay {
       opacity: 1;
       visibility: visible;
     }
@@ -242,67 +186,68 @@
     .popup {
       transform: translateY(0);
     }
-     body{
+
+    body {
       height: 400vh;
-     }
+    }
   </style>
   <script>
-   const overlay = document.getElementById("popup-overlay");
-const popup = overlay.querySelector(".popup");
-const closeBtn = document.getElementById("closePopup");
+    const overlay = document.getElementById("popup-overlay");
+    const popup = overlay.querySelector(".popup");
+    const closeBtn = document.getElementById("closePopup");
 
 
-let popupTriggered = false;
+    let popupTriggered = false;
 
 
-function showPopup() {
-  overlay.classList.add("active");
-  popup.focus();
+    function showPopup() {
+      overlay.classList.add("active");
+      popup.focus();
 
 
 
-  document.body.style.overflow = "hidden";
-}
+      document.body.style.overflow = "hidden";
+    }
 
-function closePopup() {
-  overlay.classList.remove("active");
-  document.body.style.overflow = "";
-}
+    function closePopup() {
+      overlay.classList.remove("active");
+      document.body.style.overflow = "";
+    }
 
-/* ---------------- Scroll Trigger ---------------- */
-function handleScroll() {
+    /* ---------------- Scroll Trigger ---------------- */
+    function handleScroll() {
 
-  if (popupTriggered) return;
+      if (popupTriggered) return;
 
-  const scrollTop = window.scrollY;
-  const windowHeight = window.innerHeight;
-  const docHeight = document.documentElement.scrollHeight;
+      const scrollTop = window.scrollY;
+      const windowHeight = window.innerHeight;
+      const docHeight = document.documentElement.scrollHeight;
 
-  const scrollPercent = (scrollTop + windowHeight) / docHeight;
+      const scrollPercent = (scrollTop + windowHeight) / docHeight;
 
-  if (scrollPercent >= 0.2) {
-    popupTriggered = true;
-    showPopup();
-    window.removeEventListener("scroll", handleScroll);
-  }
-}
+      if (scrollPercent >= 0.2) {
+        popupTriggered = true;
+        showPopup();
+        window.removeEventListener("scroll", handleScroll);
+      }
+    }
 
-/* ---------------- Events ---------------- */
-window.addEventListener("scroll", handleScroll);
+    /* ---------------- Events ---------------- */
+    window.addEventListener("scroll", handleScroll);
 
-closeBtn.addEventListener("click", closePopup);
+    closeBtn.addEventListener("click", closePopup);
 
-overlay.addEventListener("click", (e) => {
-  if (e.target === overlay) {
-    closePopup();
-  }
-});
+    overlay.addEventListener("click", (e) => {
+      if (e.target === overlay) {
+        closePopup();
+      }
+    });
 
-document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape" && overlay.classList.contains("active")) {
-    closePopup();
-  }
-});
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && overlay.classList.contains("active")) {
+        closePopup();
+      }
+    });
   </script>
 
 </body>
